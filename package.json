@@ -1,0 +1,11 @@
+{
+  "name": "@ecommerce/database",
+  "private": true,
+  "scripts": {
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev --name init"
+  },
+  "devDependencies": {
+    "prisma": "^5.16.0"
+  }
+}
